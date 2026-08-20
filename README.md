@@ -1,4 +1,5 @@
-# 中医古籍专科技能体系（TCM Ancient Books Skill Suite）
+# 中医古籍专科技能体系
+#（TCM Ancient Books Skill Suite）
 
 **🌐 语言 / Language / 言語：** [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · [日本語](README.ja.md)
 
