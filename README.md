@@ -1,5 +1,7 @@
 # 中医古籍专科技能体系（TCM Ancient Books Skill Suite）
 
+**🌐 语言 / Language / 言語：** [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · [日本語](README.ja.md)
+
 > 基于 700+ 部中医古籍语料，按《中国中医古籍总目》(2007) 分类体系构建的 **25 套可复用 Hermes 技能 + 1 套构建流程**，覆盖临床专科、理论源、文献类、学术流派、医案类五大维度，技能间通过 `related_skills` 形成互引闭环。
 
 ---
